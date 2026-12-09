@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Inaju Daniel — Software Engineer building practical software solutions with Go, Python and web technologies.">
+  <title>Inaju Daniel | Software Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="logo" href="#home">ID<span>.</span></a>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <div class="nav-links">
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact" class="nav-cta">Let's talk <span>↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="status-dot"></span> OPEN TO OPPORTUNITIES</div>
+        <p class="intro">Hello, I'm</p>
+        <h1>Inaju <span>Daniel.</span></h1>
+        <h2>Software Engineer <span class="muted">in the making.</span></h2>
+        <p class="hero-text">I build practical software solutions that help people and businesses work smarter. I enjoy turning real-world problems into useful, reliable applications.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projects">Explore my work <span>↗</span></a>
+          <a class="button secondary" href="mailto:inajudaniel2050@gmail.com">Contact me</a>
+        </div>
+        <div class="social-links">
+          <a href="https://github.com/inajudaniel" target="_blank" rel="noreferrer">GitHub ↗</a>
+          <a href="mailto:inajudaniel2050@gmail.com">Email ↗</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Portrait of Inaju Daniel">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <img
+          src="profile-photo.webp"
+          alt="Inaju Daniel"
+          style="display:block; position:relative; z-index:2; width:min(78%, 360px); aspect-ratio:1; object-fit:cover; object-position:center 43%; border-radius:50%; border:6px solid rgba(255,255,255,.9); box-shadow:0 18px 55px rgba(0,0,0,.18);"
+        >
+        <div class="floating-tag tag-go">GO / GOLANG</div>
+        <div class="floating-tag tag-python">PYTHON</div>
+        <div class="floating-tag tag-build">BUILD · LEARN · IMPROVE</div>
+      </div>
+      <a class="scroll-cue" href="#about">SCROLL TO EXPLORE <span>↓</span></a>
+    </section>
+
+    <section class="section container" id="about">
+      <div class="section-label">01 / ABOUT</div>
+      <div class="section-content about-grid">
+        <h2>Curious mind.<br><span>Builder's mindset.</span></h2>
+        <div>
+          <p class="large-copy">I'm Inaju Daniel, a software developer focused on building useful digital products and strengthening my craft through hands-on projects.</p>
+          <p>I enjoy backend development, problem-solving and learning how different parts of an application work together. My current focus is Go and Python, alongside the web technologies used to bring applications to life.</p>
+          <a class="text-link" href="https://github.com/inajudaniel" target="_blank" rel="noreferrer">Explore my GitHub <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section skills-section" id="skills">
+      <div class="container">
+        <div class="section-label">02 / TOOLKIT</div>
+        <div class="section-heading"><h2>Tools I work with<span>.</span></h2><p>Technologies I'm learning and using to build projects.</p></div>
+        <div class="skills-grid">
+          <article class="skill-card"><span class="skill-icon">Go</span><h3>Go (Golang)</h3><p>Backend development, APIs and application logic.</p></article>
+          <article class="skill-card"><span class="skill-icon">Py</span><h3>Python</h3><p>Programming fundamentals, scripting and CLI applications.</p></article>
+          <article class="skill-card"><span class="skill-icon">&lt;/&gt;</span><h3>HTML & CSS</h3><p>Structuring and styling responsive web interfaces.</p></article>
+          <article class="skill-card"><span class="skill-icon">JS</span><h3>JavaScript</h3><p>Adding interaction and behaviour to web pages.</p></article>
+          <article class="skill-card"><span class="skill-icon">DB</span><h3>PostgreSQL</h3><p>Relational data and database-backed applications.</p></article>
+          <article class="skill-card"><span class="skill-icon">Git</span><h3>Git & GitHub</h3><p>Version control and collaborative development workflows.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="projects">
+      <div class="section-label">03 / SELECTED WORK</div>
+      <div class="section-heading"><h2>Projects in progress<span>.</span></h2><p>Real projects where I practise, experiment and solve problems.</p></div>
+      <div class="projects-grid">
+        <article class="project-card featured">
+          <div class="project-top"><span class="project-number">01</span><span class="project-status">FEATURED PROJECT</span></div>
+          <div class="project-visual inventory-visual"><div class="mock-window"><div class="mock-bar"><i></i><i></i><i></i></div><div class="mock-title">StockBizVault <b>Inventory overview</b></div><div class="mock-stats"><span>Products<strong>Inventory</strong></span><span>Stock<strong>Tracking</strong></span><span>Sales<strong>Records</strong></span></div><div class="mock-lines"><i></i><i></i><i></i></div></div></div>
+          <div class="project-info"><div class="tags"><span>Go</span><span>PostgreSQL</span><span>HTML</span><span>CSS</span><span>JavaScript</span></div><h3>StockBizVault</h3><p>An inventory management system designed to help businesses manage products, monitor stock levels and organise sales-related operations.</p><a class="text-link" href="https://github.com/inajudaniel/stockbizvault" target="_blank" rel="noreferrer">View source code <span>↗</span></a></div>
+        </article>
+        <article class="project-card">
+          <div class="project-top"><span class="project-number">02</span><span class="project-status">PYTHON PROJECT</span></div>
+          <div class="project-visual campus-visual"><div class="ticket-card"><span class="ticket-kicker">CAMPUSFLOW / HELP DESK</span><strong>Support ticket<br>management</strong><div class="ticket-row"><b>Ticket #0240</b><span>IN PROGRESS</span></div><div class="ticket-row"><b>Reports & analytics</b><span>READY</span></div></div></div>
+          <div class="project-info"><div class="tags"><span>Python</span><span>CLI</span><span>Git</span></div><h3>CampusFlow</h3><p>A campus help desk command-line application with ticket management, search, filtering, notes and reporting features.</p><a class="text-link" href="https://github.com/inajudaniel/campus-flow_0240" target="_blank" rel="noreferrer">View source code <span>↗</span></a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="container contact-inner">
+        <div class="section-label">04 / GET IN TOUCH</div>
+        <p class="contact-kicker">Have a project or opportunity?</p>
+        <h2>Let's build<br><span>something useful.</span></h2>
+        <a class="button primary" href="mailto:inajudaniel2050@gmail.com">Send me an email <span>↗</span></a>
+        <div class="contact-details"><a href="mailto:inajudaniel2050@gmail.com">inajudaniel2050@gmail.com</a><a href="https://github.com/inajudaniel" target="_blank" rel="noreferrer">github.com/inajudaniel ↗</a></div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer container"><a class="logo" href="#home">ID<span>.</span></a><p>Designed & built by Inaju Daniel · <span id="year"></span></p><a href="#home">Back to top ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
