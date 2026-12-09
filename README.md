@@ -1,27 +1,27 @@
-# Inaju Daniel — Software Engineer Portfolio
+# Inaju Daniel — AI Engineer Portfolio
 
-A responsive, static portfolio website built with HTML, CSS and JavaScript.
+A responsive, animated portfolio built with HTML, CSS and vanilla JavaScript.
 
 ## Run locally
-1. Extract the ZIP file.
-2. Open the `index.html` file in a browser.
-3. To edit the content, open `index.html` in VS Code.
+1. Keep `index.html`, `style.css`, `script.js`, and `profile-photo.webp` in the same folder.
+2. Open `index.html` in a browser.
 
 ## Publish with GitHub Pages
-1. Create a new GitHub repository, for example `inaju-portfolio`.
-2. Upload the contents of this folder (not the ZIP itself).
-3. In the repository, open **Settings → Pages**.
-4. Under **Build and deployment**, select **Deploy from a branch**.
-5. Select the `main` branch and `/ (root)`, then save.
-6. GitHub will provide your live website URL.
+1. Open the repository connected to your GitHub Pages site.
+2. Replace the existing website files with the files in this folder (upload the files, not the ZIP itself).
+3. Keep the repository's Pages configuration set to the correct branch and root folder.
+4. Commit the changes and allow GitHub Pages to redeploy.
 
-## Details already added
-- Name: Inaju Daniel
+## Included
+- AI Engineer positioning and updated about section
+- Centered circular profile portrait
+- Responsive technical-skill cards
+- Project showcase cards linking to GitHub repositories
+- Scroll reveal, floating portrait, orbit and hover animations
+- Mobile navigation and reduced-motion accessibility support
+
+## Contact
 - Email: inajudaniel2050@gmail.com
 - GitHub: https://github.com/inajudaniel
-- Projects: StockBizVault and CampusFlow
 
-## Before publishing
-- Add your LinkedIn URL when available.
-- Review the skills and project descriptions so they accurately reflect your current experience.
-- Add a professional photo if you want one; the current design uses an initials graphic instead.
+Review the skill descriptions before publishing so they continue to reflect your current experience.
